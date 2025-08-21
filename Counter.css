@@ -1,0 +1,19 @@
+.count-container{
+    background-color:rgba(255, 255, 255, 0.598);
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    gap:30px;
+    border-radius: 5px;
+}
+
+#btn{
+    background-color: rgb(211, 97, 116);
+    padding:5px;
+    color:white;
+    border-radius: 2px;
+}
+
+#btn:hover{
+    background-color: rgba(211, 97, 116, 0.817);
+}
